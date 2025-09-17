@@ -1,6 +1,6 @@
 import logo from "./assets/WhatsApp Image 2025-09-07 à 18.30.49_171f0421.jpg";
 
-function App() {
+function SplashScreen() {
   return (
     <div
       style={{
@@ -26,4 +26,4 @@ function App() {
   );
 }
 
-export default App;
+export default SplashScreen;
